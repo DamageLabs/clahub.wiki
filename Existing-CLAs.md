@@ -6,3 +6,6 @@
 * <http://framework.zend.com/wiki/display/ZFPROP/Contributor+License+Agreement>
 * <http://nodejs.org/cla.html>
 * <http://developer.appcelerator.com/cla> ( [via this page](https://wiki.appcelerator.org/display/guides/Contributing+APIDocs) )
+* apache
+  * <http://www.apache.org/licenses/cla-corporate.txt>
+  * <http://www.apache.org/licenses/icla.txt> 
