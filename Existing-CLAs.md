@@ -5,4 +5,4 @@
 * <https://cla.jboss.org/contributions/view_cla.seam?type=c>
 * <http://framework.zend.com/wiki/display/ZFPROP/Contributor+License+Agreement>
 * <http://nodejs.org/cla.html>
-* <http://developer.appcelerator.com/cla> [via](https://wiki.appcelerator.org/display/guides/Contributing+APIDocs#ContributingAPIDocs-SigningtheContributorsLicenseAgreement(CLA))
+* <http://developer.appcelerator.com/cla> [via](https://wiki.appcelerator.org/display/guides/Contributing+APIDocs)
