@@ -8,4 +8,7 @@
 * <http://developer.appcelerator.com/cla> ( [via this page](https://wiki.appcelerator.org/display/guides/Contributing+APIDocs) )
 * apache
   * <http://www.apache.org/licenses/cla-corporate.txt>
-  * <http://www.apache.org/licenses/icla.txt> 
+  * <http://www.apache.org/licenses/icla.txt>
+* chromium (per http://dev.chromium.org/developers/contributing-code):
+  * <http://code.google.com/legal/individual-cla-v1.0.html>
+  * <http://code.google.com/legal/corporate-cla-v1.0.html>
