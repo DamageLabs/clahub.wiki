@@ -12,3 +12,4 @@
 * chromium (per http://dev.chromium.org/developers/contributing-code):
   * <http://code.google.com/legal/individual-cla-v1.0.html>
   * <http://code.google.com/legal/corporate-cla-v1.0.html>
+* <https://github.com/square/cane>
