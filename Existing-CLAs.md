@@ -13,3 +13,6 @@
   * <http://code.google.com/legal/individual-cla-v1.0.html>
   * <http://code.google.com/legal/corporate-cla-v1.0.html>
 * <https://github.com/square/cane>
+* <https://cla.js.foundation/moment/moment>
+* <https://cla-assistant.io/blackbaud/skyux>
+* <https://agentcontribs.kaltura.org>
